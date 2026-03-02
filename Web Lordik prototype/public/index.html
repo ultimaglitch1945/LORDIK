@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LORDIK - BKK SMKN 10 Surabaya</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>LORDIK</h1>
+      <p>Lowongan Kerja Digital BKK SMKN 10 Surabaya</p>
+    </header>
+
+    <main>
+      <section id="loginCard" class="card">
+        <h2>Login</h2>
+        <input id="username" placeholder="Username" />
+        <input id="password" type="password" placeholder="Password" />
+        <button id="loginBtn">Masuk</button>
+        <p class="hint">Akun contoh: admin/admin123, alumni1/alumni123, ptmaju/perusahaan123</p>
+      </section>
+
+      <section id="dashboard" class="card hidden">
+        <div class="row-between">
+          <h2 id="welcome"></h2>
+          <button id="logoutBtn">Logout</button>
+        </div>
+
+        <div id="umumPanel">
+          <h3>Daftar Lowongan</h3>
+          <input id="filterPosisi" placeholder="Filter posisi" />
+          <button id="loadLowongan">Muat Lowongan</button>
+          <ul id="lowonganList"></ul>
+        </div>
+
+        <div id="pelamarPanel" class="hidden">
+          <h3>Riwayat Lamaran Saya</h3>
+          <ul id="riwayatList"></ul>
+        </div>
+
+        <div id="perusahaanPanel" class="hidden">
+          <h3>Pelamar pada Lowongan Saya</h3>
+          <ul id="pelamarList"></ul>
+        </div>
+
+        <div id="adminPanel" class="hidden">
+          <h3>Ringkasan Admin</h3>
+          <pre id="adminSummary"></pre>
+        </div>
+      </section>
+    </main>
+
+    <script src="/main.js"></script>
+  </body>
+</html>
